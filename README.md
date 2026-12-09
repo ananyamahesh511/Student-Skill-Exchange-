@@ -156,13 +156,7 @@ String password = "your_password";
 
 ---
 
-## Author
 
-**Ananya M**
-
-GitHub: https://github.com/ananyamahesh511
-
-LinkedIn: https://linkedin.com/in/your-linkedin-profile
 
 ---
 
